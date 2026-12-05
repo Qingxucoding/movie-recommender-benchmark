@@ -1,0 +1,13 @@
+run_id: neumf_b_wd1e5_s2026
+model: NeuMF
+stage: NeuMF_B
+variant: wd1e5
+parameters:
+  mf_embedding_size: 32
+  mlp_embedding_size: 32
+  mlp_hidden_size:
+  - 64
+  - 32
+  learning_rate: 0.001
+  dropout_prob: 0.1
+  weight_decay: 1.0e-05

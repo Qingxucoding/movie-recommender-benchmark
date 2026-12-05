@@ -1,0 +1,13 @@
+run_id: neumf_a_d32_lr5e4_s2026
+model: NeuMF
+stage: NeuMF_A
+variant: dimension=32,lr=0.0005
+parameters:
+  mf_embedding_size: 32
+  mlp_embedding_size: 32
+  mlp_hidden_size:
+  - 64
+  - 32
+  learning_rate: 0.0005
+  dropout_prob: 0.1
+  weight_decay: 0.0

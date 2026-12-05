@@ -1,0 +1,16 @@
+# CPU torch is installed first from https://download.pytorch.org/whl/cpu.
+torch==2.2.2+cpu
+recbole==1.2.1
+numpy==1.26.4
+scipy==1.12.0
+pandas==2.1.4
+scikit-learn==1.4.2
+matplotlib==3.8.4
+PyYAML==6.0.2
+ray==2.6.3
+pyarrow==14.0.2
+tensorboard==2.16.2
+tensorboardX==2.6.2.2
+protobuf==4.25.8
+psutil==5.9.8
+threadpoolctl==3.5.0

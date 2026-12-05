@@ -1,0 +1,8 @@
+run_id: ease_timing_r01_s2026
+model: EASE
+stage: cost_repeat
+variant: timing_repeat=1
+parameters:
+  reg_weight: 500.0
+training_seed: 2026
+purpose: Deterministic solution; repetitions measure cost, not seed robustness.

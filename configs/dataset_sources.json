@@ -1,0 +1,14 @@
+{
+  "dataset_sources": [
+    {
+      "file": "data/raw/ml-100k.inter",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/dataset_example/ml-100k/ml-100k.inter",
+      "sha256": "4edb74e2a81178c2ba9ff381495f754f996c4aea351b1272ca36b43da0935eff"
+    },
+    {
+      "file": "data/raw/ml-100k.item",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/dataset_example/ml-100k/ml-100k.item",
+      "sha256": "51d7cdf777ce5c0f5b32c1d947a4a81fe07d75e78abbe761e0cd4d0756064532"
+    }
+  ]
+}
