@@ -1,0 +1,6 @@
+model: EASE
+reg_weight: 250.0
+train_neg_sample_args: null
+epochs: 1
+eval_step: 1
+stopping_step: 1

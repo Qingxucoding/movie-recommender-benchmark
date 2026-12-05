@@ -1,0 +1,83 @@
+{
+  "retrieved_at_utc": "2026-11-26T04:58:52.335691+00:00",
+  "resources": [
+    {
+      "file": "data/raw/ml-100k.inter",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/dataset_example/ml-100k/ml-100k.inter",
+      "bytes": 1979230,
+      "sha256": "4edb74e2a81178c2ba9ff381495f754f996c4aea351b1272ca36b43da0935eff"
+    },
+    {
+      "file": "data/raw/ml-100k.item",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/dataset_example/ml-100k/ml-100k.item",
+      "bytes": 66632,
+      "sha256": "51d7cdf777ce5c0f5b32c1d947a4a81fe07d75e78abbe761e0cd4d0756064532"
+    },
+    {
+      "file": "docs/references/EASE_2019.pdf",
+      "url": "https://arxiv.org/pdf/1905.03375",
+      "bytes": 1488690,
+      "sha256": "2e09f6ed2c5e455c5481c934b27b20d5a683755d2ab347831ede23af779aa920"
+    },
+    {
+      "file": "docs/references/NCF_2017.pdf",
+      "url": "https://arxiv.org/pdf/1708.05031",
+      "bytes": 1520085,
+      "sha256": "45177d4c9b98cc30eef4c8fdf3795ba790192e85a0c350ca597666342bb85b7d"
+    },
+    {
+      "file": "docs/references/Reproducibility_2019.pdf",
+      "url": "https://arxiv.org/pdf/1907.06902",
+      "bytes": 616400,
+      "sha256": "772fd88ba7ae952415e34e5c3e89eced1bd77dfa2d2222a8c36440d6729bc9dd"
+    },
+    {
+      "file": "vendor/recbole_v1_2_1_ease.py",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/model/general_recommender/ease.py",
+      "bytes": 2767,
+      "sha256": "208a9577467a97f1b4aa1f218c8ae56a470a5fce11d5b3c68fb330d08673c312"
+    },
+    {
+      "file": "vendor/recbole_v1_2_1_neumf.py",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/model/general_recommender/neumf.py",
+      "bytes": 6451,
+      "sha256": "f247040256ec9824cf4df052f1dc2c002fb9e918dc5fae8d4b4b0292cd1eb7a4"
+    },
+    {
+      "file": "vendor/recbole_v1_2_1_NeuMF.yaml",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/properties/model/NeuMF.yaml",
+      "bytes": 826,
+      "sha256": "0a05b9964d96ee008c05a3c974286b671c915a67a27d279c13335a1277252ec0"
+    },
+    {
+      "file": "vendor/recbole_v1_2_1_EASE.yaml",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/properties/model/EASE.yaml",
+      "bytes": 71,
+      "sha256": "553b2db2576edfd844717ad79a28ec900efacb78f0c22a7ca5d36b0cb5b80013"
+    },
+    {
+      "file": "vendor/recbole_v1_2_1_overall.yaml",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/properties/overall.yaml",
+      "bytes": 4037,
+      "sha256": "d82f7ace4ee4a2548d801b268f339d6e355ff63fa3fe9fb6fd25f41b380e87bc"
+    },
+    {
+      "file": "vendor/recbole_v1_2_1_ML100K.yaml",
+      "url": "https://raw.githubusercontent.com/RUCAIBox/RecBole/v1.2.1/recbole/properties/dataset/ml-100k.yaml",
+      "bytes": 3662,
+      "sha256": "bb257d32efafd3e03b366fd4cd4e3f37285236c70cbea5cd9aad20850cda2e5a"
+    },
+    {
+      "file": "vendor/NCF_original_README.md",
+      "url": "https://raw.githubusercontent.com/hexiangnan/neural_collaborative_filtering/master/README.md",
+      "bytes": 4631,
+      "sha256": "28ff41637a6f7496450cc1f9360a068ed30782730f2b361b4d3bcdf60d13edf4"
+    },
+    {
+      "file": "vendor/NCF_original_evaluate.py",
+      "url": "https://raw.githubusercontent.com/hexiangnan/neural_collaborative_filtering/master/evaluate.py",
+      "bytes": 2473,
+      "sha256": "237c1c543c4caf151f64fdd11feba3a7cb340156feb412d84dd14fb0e7c6f624"
+    }
+  ]
+}

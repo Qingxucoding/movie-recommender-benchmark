@@ -1,0 +1,6 @@
+run_id: ease_l0050_s2026
+model: EASE
+stage: EASE
+variant: lambda=50
+parameters:
+  reg_weight: 50.0

@@ -1,0 +1,15 @@
+run_id: neumf_neg1_s2027
+model: NeuMF
+stage: paired_seed_confirmation
+variant: negatives=1,seed=2027
+parameters:
+  mf_embedding_size: 32
+  mlp_embedding_size: 32
+  mlp_hidden_size:
+  - 64
+  - 32
+  learning_rate: 0.001
+  dropout_prob: 0.1
+  weight_decay: 0.0
+training_seed: 2027
+negative_samples_per_positive: 1

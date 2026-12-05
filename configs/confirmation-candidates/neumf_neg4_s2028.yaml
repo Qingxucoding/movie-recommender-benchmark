@@ -1,0 +1,22 @@
+run_id: neumf_neg4_s2028
+model: NeuMF
+stage: paired_seed_confirmation
+variant: negatives=4,seed=2028
+parameters:
+  mf_embedding_size: 32
+  mlp_embedding_size: 32
+  mlp_hidden_size:
+  - 64
+  - 32
+  learning_rate: 0.001
+  dropout_prob: 0.1
+  weight_decay: 0.0
+  train_batch_size: 5120
+  train_neg_sample_args:
+    distribution: uniform
+    sample_num: 4
+    alpha: 1.0
+    dynamic: false
+    candidate_num: 0
+training_seed: 2028
+negative_samples_per_positive: 4
